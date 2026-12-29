@@ -16,7 +16,7 @@
 
     <properties>
         <mhl.test.jvmArgs>${mhl.mockito.agentArg}</mhl.test.jvmArgs>
-        <mapstruct.version>1.6.3</mapstruct.version>
+        <mapstruct.version>1.7.0</mapstruct.version>
     </properties>
 
     <dependencies>
